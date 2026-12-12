@@ -1,0 +1,53 @@
+package exercises.VehicleTester;
+
+import java.util.Scanner;
+
+public class Actions {
+
+    
+    
+    private int input = 9;
+
+    public int getInput() {
+        return input;
+    }
+
+    public void setInput(int input) {
+        this.input = input;
+    }
+
+    public void showOptions(){  
+        Scanner sc = new Scanner(System.in);
+
+
+
+        while (getInput() != 0){
+        
+        System.out.println("1 - Status");
+        System.out.println("2 - Turn on/off the vehicle");
+        System.out.println("3 - Speed up");
+        System.out.println("4 - Speed down");
+        System.out.println("5 - Shift up");
+        System.out.println("6 - Shift down");
+        System.out.println("0 - Quit tester");
+
+        setInput(sc.nextInt());
+
+        switch(input){
+
+            case 1:
+                System.out.println("Clicked 1");
+                break;
+
+            case 0:
+                System.out.println("Endend program");
+                break;
+
+        }
+
+     }
+
+    }
+
+    
+}
