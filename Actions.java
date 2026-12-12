@@ -2,7 +2,7 @@ package exercises.VehicleTester;
 
 import java.util.Scanner;
 
-public class Actions {
+public class Actions extends Vehicle{
 
     
     
@@ -36,9 +36,12 @@ public class Actions {
         switch(input){
 
             case 1:
-                System.out.println("Clicked 1");
+                System.out.println("Show status here");
                 break;
 
+            case 2:
+                startStop();
+                break;
             case 0:
                 System.out.println("Endend program");
                 break;
