@@ -28,6 +28,9 @@ public class Vehicle implements InnerVehicle{
             System.out.println("--> The vehicle is on \n");
             
         }
+        else if(on == true && getSpeed() > 0){
+            System.out.println("The car must stop before turning it off");
+        }
         else{
             System.out.println("Turning the vehicle off...");
             try {
