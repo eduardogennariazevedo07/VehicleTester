@@ -45,6 +45,10 @@ public class Actions extends Vehicle{
             case 3:
                 speedUp();
                 break;
+
+            case 4:
+                speedDown();
+                break;
             case 0:
                 System.out.println("Endend program");
                 break;

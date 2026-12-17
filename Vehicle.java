@@ -56,10 +56,27 @@ public class Vehicle implements InnerVehicle{
             
         }else{
         setSpeed(speed + 10);
-        System.out.println("Actual speed: "+getSpeed());
+        System.out.println("The car speeded up!");
+        System.out.println("Actual speed: "+getSpeed() + " km/h");
         }
     }
 
+    public void speedDown(){
+        if(on == false){
+            System.out.println("The car must be on first!");
+        }
+        else if(getSpeed() - 10 <= 0){
+            setSpeed(0);
+            System.out.println("The car is not moving");
+            System.out.println("Actual speed: "+ getSpeed()+ " km/h");
+        }
+        
+        else{
+            setSpeed(speed -10);
+            System.out.println("The car speeded down!");
+            System.out.println("Actual speed: "+getSpeed()+ " km/h");
+        }
+    }
 
     
 }
