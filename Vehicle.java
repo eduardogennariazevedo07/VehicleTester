@@ -11,7 +11,7 @@ interface InnerVehicle {
 public class Vehicle implements InnerVehicle{
     
     private boolean on = false;
-    private double speed = 0;
+    private int speed = 0;
     
 
     @Override
@@ -41,12 +41,12 @@ public class Vehicle implements InnerVehicle{
     }
 
 
-    public double getSpeed() {
+    public int getSpeed() {
         return speed;
     }
 
 
-    public void setSpeed(double speed) {
+    public void setSpeed(int speed) {
         this.speed = speed;
     }
 
