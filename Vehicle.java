@@ -11,6 +11,7 @@ interface InnerVehicle {
 public class Vehicle implements InnerVehicle{
     
     private boolean on = false;
+    private double speed = 0;
     
 
     @Override
@@ -37,8 +38,26 @@ public class Vehicle implements InnerVehicle{
             on = false;
             System.out.println("--> The vehicle is off \n");
         }
+    }
 
-        
+
+    public double getSpeed() {
+        return speed;
+    }
+
+
+    public void setSpeed(double speed) {
+        this.speed = speed;
+    }
+
+    public void speedUp(){
+        if(on == false){
+            System.out.println("The car must be on first!");
+            
+        }else{
+        setSpeed(speed + 10);
+        System.out.println("Actual speed: "+getSpeed());
+        }
     }
 
 

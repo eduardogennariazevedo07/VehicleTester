@@ -1,5 +1,4 @@
 package exercises.VehicleTester;
-
 import java.util.Scanner;
 
 public class Actions extends Vehicle{
@@ -41,6 +40,10 @@ public class Actions extends Vehicle{
 
             case 2:
                 startStop();
+                break;
+
+            case 3:
+                speedUp();
                 break;
             case 0:
                 System.out.println("Endend program");
