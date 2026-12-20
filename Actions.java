@@ -35,7 +35,7 @@ public class Actions extends Vehicle{
         switch(input){
 
             case 1:
-                System.out.println("Show status here");
+                showStatus();
                 break;
 
             case 2:

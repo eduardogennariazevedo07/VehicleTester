@@ -80,6 +80,14 @@ public class Vehicle implements InnerVehicle{
             System.out.println("Actual speed: "+getSpeed()+ " km/h");
         }
     }
+    
+    public void showStatus(){
+        System.out.println("--> Car status:");
+        String status = (on == false) ? "The car is: OFF" : "The car is: ON";
+        System.out.println(status);
 
+        System.out.println("Actual speed: " + getSpeed());
+        System.out.println("Actual gear: IMPLEMENT GEAR TRACK HERE");
+    }
     
 }
